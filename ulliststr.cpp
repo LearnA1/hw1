@@ -35,6 +35,10 @@ void ULListStr::push_back(const std::string& val){
 
     head_ = node;
     tail_ = node;
+
+    size_++;
+    return;
+
   }
   else if (tail_->last < ARRSIZE){
     tail_->val[tail_->last] = val;
@@ -83,6 +87,8 @@ void ULListStr::push_front(const std::string& val){
     node->first = ARRSIZE - 1;
     node->last = ARRSIZE;
     node->val[node->first] = val;
+    size_++;
+    return;
   }
   if (head_->first > 0){
     head_->first -= 1;

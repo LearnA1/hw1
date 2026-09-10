@@ -13,6 +13,7 @@ the function below should be the only one in this file.
 #include "split.h"
 
 /* Add a prototype for a helper function here if you need */
+void addNode(Node*& list, Node* node);
 
 void addNode(Node*& list, Node* node){
   if (list == nullptr){
